@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pwtool"
+version = "0.1.0"
+description = "Password Strength Analyzer & Custom Wordlist Generator (educational)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Your Name", email = "you@example.com"}]
+dependencies = [
+    "click>=8.0"
+]
+optional-dependencies = {
+    "zxcvbn" = ["zxcvbn-python>=4.0"]
+}
+[project.urls]
+"Repository" = "https://github.com/<your-username>/pwtool"
